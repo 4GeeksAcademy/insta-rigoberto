@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Post estilo Instagram</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      padding: 40px 0;
+    }
+
+    .post {
+      background: #fff;
+      width: 400px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* HEADER */
+    .post-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+    }
+
+    .user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 32px;
+      height: 32px;
+      background: #000;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+    }
+
+    .username {
+      font-weight: bold;
+    }
+
+    .menu {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* IMAGE */
+    .post-img img {
+      width: 100%;
+      display: block;
+    }
+
+    /* ACTIONS */
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 14px;
+      font-size: 22px;
+    }
+
+    .actions-left span {
+      margin-right: 12px;
+      cursor: pointer;
+    }
+
+    /* CONTENT */
+    .content {
+      padding: 0 14px 14px;
+      font-size: 14px;
+    }
+
+    .likes {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .text {
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="post">
+
+    <div class="post-header">
+      <div class="user">
+        <div class="logo">5</div>
+        <div>
+          <div class="username">HTML5</div>
+          <div style="font-size:12px;color:#555;">Rigoberto</div>
+        </div>
+      </div>
+      <div class="menu">⋮</div>
+    </div>
+
+    <div class="post-img">
+      <!-- Cambia la ruta por tu imagen -->
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/006/467/889/small_2x/landscape-with-fog-in-mountains-sunset-photo.jpg" >
+    </div>
+
+    <div class="actions">
+      <div class="actions-left">
+        <span>♡</span>
+        <span>💬</span>
+        <span>✈️</span>
+      </div>
+      <div>
+        <span>🔖</span>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="likes">
+        Liked by <b>4GeeksAcademy</b>, <b>html5</b>, <b>Web</b> and <b>100,000 others</b>
+      </div>
+      <div class="text">
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
+        nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
